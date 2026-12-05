@@ -375,7 +375,7 @@ public class ChatController : MonoBehaviour
         
         // 【更新】你的新 Blender 路径
         string blenderPath = @"Z:\Program Files\Blender Foundation\Blender 5.3\blender-launcher.exe"; 
-        string baseDir = @"E:\AI\AgentProject\backend\agent_tools\blender_files";
+        string baseDir = @"E:\AI\AgentProject\Multimodal3DAgent\backend\agent_tools\blender_files";
         string blendFile = System.IO.Path.Combine(baseDir, currentModelKeyword == "MechBird" ? "mock_mechbird.blend" : "mock_hedgehog.blend");
 
         try
